@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "start:dev": "npx ts-node-dev --transpile-only index.ts",
-    "start:prod": "node ./dist/index.js",
+    "build": "node init && tsc",
+    "start:dev": "node init && npx ts-node-dev --transpile-only index.ts",
+    "start:prod": "node init && node ./dist/index.js",
     "lint": "eslint src/**/*.ts",
     "lint:fix": "eslint src/**/*.ts --fix",
     "format": "prettier . --write",
